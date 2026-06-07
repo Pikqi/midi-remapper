@@ -1,0 +1,18 @@
+[input]
+port_name = ""
+
+[output]
+port_name = "MidiRemapper"
+
+[remap]
+offset = 9
+ranges = [
+    [3, 11],
+    [14, 22],
+    [23, 31],
+]
+
+[bank]
+sysex_prefix = [0x42, 0x40, 0x00, 0x01, 0x04, 0x00, 0x5F, 0x4F]
+max_bank = 3
+default_bank = 0
